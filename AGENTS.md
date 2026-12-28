@@ -8,5 +8,5 @@
 
 ## Verification
 
-- `mise run check` (runs `arbitre`, `oxfmt`, `mise fmt`, whitespace, `EFI/OC/config.plist` plist & blank SMBIOS check, and `gitleaks dir . --redact`)
+- `mise run check`
 - `plutil -lint EFI/OC/config.plist`
