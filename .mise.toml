@@ -1,7 +1,8 @@
 [tasks."check:efi"]
 description = "Validate OpenCore Config & Secrets"
 run = """
-python3 -c 'import plistlib; cfg = plistlib.load(open("EFI/OC/config.plist", "rb")); g = cfg["PlatformInfo"]["Generic"]; assert not g["SystemSerialNumber"] and not g["MLB"] and not g["SystemUUID"] and not g["ROM"], "PlatformInfo > Generic must stay blank"'
+python3 -B -m unittest discover -s scripts
+python3 -B scripts/check_efi.py
 gitleaks dir . --redact
 """
 
