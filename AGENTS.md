@@ -9,4 +9,3 @@
 ## Verification
 
 - `mise run check`
-- `plutil -lint EFI/OC/config.plist`
