@@ -7,4 +7,4 @@ python3 -B scripts/check_efi.py
 
 [tasks.check]
 description = "Run Repository Checks"
-depends = ["check:base", "check:efi", "check:secrets"]
+depends = ["check:base", "check:efi", "check:python", "check:secrets"]

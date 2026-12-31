@@ -18,4 +18,4 @@ jobs:
     name: Check
     uses: maxexcloo/dotfiles/.github/workflows/reusable-check.yaml@main
     with:
-      tools: gitleaks python
+      tools: gitleaks python ruff
