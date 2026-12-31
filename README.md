@@ -1,4 +1,4 @@
-# MiniBook X N150 Hackintosh
+# Hackintosh MiniBook X N150
 
 OpenCore EFI for the CHUWI MiniBook X N150 (Intel Twin Lake, iGPU `8086:46D4`)
 running macOS Tahoe 26.7.3 with SMBIOS `MacBookPro16,2`.
